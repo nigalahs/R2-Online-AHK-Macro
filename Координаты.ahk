@@ -5,7 +5,7 @@
 CoordMode("Mouse", "Screen")
 CoordMode("Pixel", "Screen")
 
-savePath := "C:\Users\Sergey\Documents\AutoHotkey\PixelCoords.txt"
+savePath := A_ScriptDir "\PixelCoords.txt"
 
 ; Окно предпросмотра цвета
 preview := Gui("+AlwaysOnTop -Caption +ToolWindow +Border")
